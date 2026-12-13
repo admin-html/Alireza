@@ -1,9 +1,5 @@
-// ✏️ فقط همین فایل را برای تعویض تصاویر ویرایش کن.
-// هر مقدار می‌تواند مسیر فایل داخل پروژه (assets/img/x.webp) یا لینک کامل (https://...) باشد.
-// fit = اختیاری: 'contain' برای تصاویری که نباید برش بخورند (مثل لوگو) · cover = تصویر کارت و بالای صفحه پروژه · gallery = تصاویر پایین صفحه پروژه · video = ویدیوی اختیاری (خالی = ندارد)
 window.IMAGES = {
   me: 'assets/img/me.webp',
-  // سه تصویر قاب‌های بالای صفحه اصلی (بزرگ، پایین-چپ، پایین-راست)
   hero: ['assets/img/araxai-1.webp', 'assets/img/masterbargh-1.webp', 'assets/img/digimobile-1.webp'],
   projects: {
     masterbargh: { cover: 'assets/img/masterbargh-1.webp', gallery: ['assets/img/masterbargh-2.webp', 'assets/img/masterbargh-3.webp', 'assets/img/masterbargh-4.webp', 'assets/img/masterbargh-5.webp'], video: '' },
