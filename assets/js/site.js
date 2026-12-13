@@ -5,7 +5,7 @@ window.SITE = {
   paperPdf: 'https://tdp.robocup.org/wp-content/uploads/tdp/robocup/2023/robocupsoccer-simulation-2d/robo2d-428/robocup-2023-robocupsoccer-simulation-2d-robo2d8dOHrvbIUD.pdf',
   scholar: 'https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=robo2d+team',
   ui: {
-    fa: { name:'علیرضا حسن‌خانی', home:'خانه', about:'سوابق', skills:'مهارت‌ها', projects:'پروژه‌ها', contact:'تماس', resume:'دریافت رزومه', 
+    fa: { name:'علیرضا حسن‌خانی', home:'خانه', about:'سوابق', skills:'مهارت‌ها', projects:'پروژه‌ها', contact:'تماس', resume:'دریافت ', 
       kicker:'طراح و توسعه‌دهنده وب', h1a:'سلام، من علیرضا حسن‌خانی هستم.', h1b:'سیستم‌های <em>اختصاصی</em> وب می‌سازم.',
       sub:'توسعه‌دهنده Full-Stack با ۵ تا ۶ سال تجربه در WordPress و PHP؛ از معماری و دیتابیس تا سرور و راه‌اندازی نهایی.',
       viewP:'مشاهده پروژه‌ها', contactMe:'ارتباط با من', open:'آماده همکاری در پروژه‌های جدید',
