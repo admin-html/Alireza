@@ -12,7 +12,7 @@ function dg(lay){const rtl=lang==='fa',W=760,rh=58,gp=26,lw=120;let o=`<svg clas
   if(i<lay.length-1){const cx=rtl?(W-lw)/2:lw+(W-lw)/2;o+=`<path d="M${cx} ${y+rh}v${gp}M${cx-4} ${y+rh+gp-6}l4 6 4-6"/>`}});
  return o+'</svg>'}
 function head(){const u=T(),home=location.pathname.endsWith('project.html')?'index.html':'';
- return `<header class="top"><div class="w nb"><a class="lg" href="index.html"><span class="mk">AH</span><b>${u.name}</b></a><nav>${[['',u.home],['#about',u.about],['#skills',u.skills],['#projects',u.projects],['#contact',u.contact]].map(([h,t])=>`<a href="index.html${h}">${t}</a>`).join('')}</nav><div class="ctl"><button class="rs" id="rs">${u.resume} ${ico.dl}</button><button class="ib" id="th" aria-label="theme">${theme==='dark'?ico.moon:ico.sun}</button><button class="ib lb" id="lg" aria-label="language">${lang==='fa'?'EN':'FA'}</button></div></div></header>`}
+ return `<header class="top"><div class="w nb"><a class="lg" href="index.html"><span class="mk">AH</span><b>${u.name}</b></a><nav>${[['',u.home],['#about',u.about],['#skills',u.skills],['#projects',u.projects],['#contact',u.contact]].map(([h,t])=>`<a href="index.html${h}">${t}</a>`).join('')}</nav><div class="ctl"><div class="rw"><button class="rs" id="rs" aria-haspopup="true">${u.resume} ${ico.dl}</button><div class="mn" id="mn" hidden><a href="${(S.resumeUrl||{}).fa||'#'}" download>${u.pdfFa}</a><a href="${(S.resumeUrl||{}).en||'#'}" download>${u.pdfEn}</a></div></div><button class="ib" id="th" aria-label="theme">${theme==='dark'?ico.moon:ico.sun}</button><button class="ib lb" id="lg" aria-label="language">${lang==='fa'?'EN':'FA'}</button></div></div></header>`}
 function secT(t){return `<h2 class="st"><span>${t}</span></h2>`}
 function home(){const u=T(),h=IM.hero;
  const cards=PR.map(p=>`<a class="pc rv" href="project.html?p=${p.id}"><div class="pt"><span class="tg">${L(p.tag)}</span><h3>${L(p.title)}</h3><p>${L(p.summary)}</p><span class="ln">${u.view} →</span></div><div class="pi" style="${im(p).fit?'background:#fff':''}"><img loading="lazy" style="${im(p).fit?'object-fit:'+im(p).fit:''}" src="${im(p).cover}" alt="${L(p.title)}"></div></a>`).join('');
@@ -41,7 +41,7 @@ function render(){const u=T();document.documentElement.lang=lang;document.docume
  $('#app').innerHTML=head()+(document.body.dataset.page==='home'?home():project())+`<footer class="w ft">© ${new Date().getFullYear()} ${u.name} · ${u.rights}</footer>`;
  $('#th').onclick=()=>{theme=theme==='dark'?'light':'dark';st('theme',theme);render()};
  $('#lg').onclick=()=>{lang=lang==='fa'?'en':'fa';st('lang',lang);render()};
- $('#rs').onclick=()=>S.resumeUrl?window.open(S.resumeUrl,'_blank'):print();
+ const R=S.resumeUrl||{};$('#rs').onclick=e=>{e.stopPropagation();if(R.fa||R.en)$('#mn').hidden=!$('#mn').hidden;else print()};document.onclick=()=>{const m=$('#mn');if(m)m.hidden=true};
  const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
  document.querySelectorAll('.gal img').forEach(i=>i.onclick=()=>open(i.src,'_blank'))}
 render();

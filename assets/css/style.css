@@ -11,6 +11,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}h1,h2,h3,p
 .nb nav{display:flex;gap:30px;font-size:14px;color:var(--mu)}.nb nav a{padding:26px 0;border-bottom:2px solid transparent}.nb nav a:hover,.nb nav a:first-child{color:var(--tx)}.nb nav a:first-child{color:var(--ac);border-color:var(--ac)}
 .ctl{display:flex;align-items:center;gap:10px}
 .rs{display:flex;gap:8px;align-items:center;font:600 13px Vazirmatn;color:var(--ac);background:none;border:1px solid var(--ac);border-radius:14px;padding:8px 18px;cursor:pointer;transition:.2s}.rs:hover{background:var(--ac);color:var(--on)}
+.rw{position:relative}.mn{position:absolute;inset-inline-end:0;top:calc(100% + 8px);min-width:190px;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:6px;box-shadow:0 20px 40px var(--sh);z-index:30}.mn[hidden]{display:none}.mn a{display:block;padding:9px 14px;border-radius:10px;font-size:14px}.mn a:hover{background:var(--bar);color:var(--ac)}
 .ib{width:40px;height:40px;display:grid;place-items:center;background:none;border:0;color:var(--mu);cursor:pointer;border-radius:12px;font:600 13px Vazirmatn}.ib:hover{color:var(--ac);background:var(--sf)}
 .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center;padding:60px 0 40px}
 .kk{display:flex;align-items:center;gap:14px;color:var(--ac);font-size:16px}.kk:before{content:"";width:46px;height:1px;background:var(--ac)}

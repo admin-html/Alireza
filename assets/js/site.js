@@ -1,11 +1,12 @@
+// اطلاعات تماس و متن‌های عمومی سایت (فارسی/انگلیسی)
 window.SITE = {
   email: 'alirezahasankhani86@gmail.com', phone: '09372441471', telegram: 'https://t.me/ShadowWolf_SW',
   karlancer: 'https://www.karlancer.com/profile/172806',
-  resumeUrl: '', 
+  resumeUrl: { fa: 'assets/resume/Alireza-Hassankhani-Resume-FA.pdf', en: 'assets/resume/Alireza-Hassankhani-Resume-EN.pdf' }, // مسیر رزومه PDF هر زبان؛ اگر خالی باشند، پنجره چاپ باز می‌شود
   paperPdf: 'https://tdp.robocup.org/wp-content/uploads/tdp/robocup/2023/robocupsoccer-simulation-2d/robo2d-428/robocup-2023-robocupsoccer-simulation-2d-robo2d8dOHrvbIUD.pdf',
   scholar: 'https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=robo2d+team',
   ui: {
-    fa: { name:'علیرضا حسن‌خانی', home:'خانه', about:'سوابق', skills:'مهارت‌ها', projects:'پروژه‌ها', contact:'تماس', resume:'دریافت رزومه', 
+    fa: { name:'علیرضا حسن‌خانی', home:'خانه', about:'سوابق', skills:'مهارت‌ها', projects:'پروژه‌ها', contact:'تماس', resume:'دریافت رزومه', pdfFa:'رزومه فارسی', pdfEn:'English résumé',
       kicker:'طراح و توسعه‌دهنده وب', h1a:'سلام، من علیرضا حسن‌خانی هستم.', h1b:'سیستم‌های <em>اختصاصی</em> وب می‌سازم.',
       sub:'توسعه‌دهنده Full-Stack با ۵ تا ۶ سال تجربه در WordPress و PHP؛ از معماری و دیتابیس تا سرور و راه‌اندازی نهایی.',
       viewP:'مشاهده پروژه‌ها', contactMe:'ارتباط با من', open:'آماده همکاری در پروژه‌های جدید',
@@ -17,7 +18,7 @@ window.SITE = {
       paperT:'مقاله علمی', paperD:'RoboCup 2023 · Soccer Simulation 2D · پیاده‌سازی با C++. الگوریتم‌های پاس و Through Pass با دیاگرام ورونوی، سه نوع دریبل، Mark و Block، تصمیم‌گیری و مدیریت استقامت.', dl:'دانلود PDF',
       contactT:'بیایید با هم بسازیم', tg:'تلگرام', kl:'کارلنسر',
       back:'همه پروژه‌ها', role:'نقش', tech:'تکنولوژی', status:'وضعیت', ctx:'زمینه', built:'کاری که انجام شد', dec:'تصمیم‌های فنی', arch:'معماری', shots:'تصاویر', prev:'قبلی', next:'بعدی', nf:'پروژه پیدا نشد', rights:'تهران' },
-    en: { name:'Alireza Hassankhani', home:'Home', about:'Experience', skills:'Skills', projects:'Projects', contact:'Contact', resume:'Get résumé',
+    en: { name:'Alireza Hassankhani', home:'Home', about:'Experience', skills:'Skills', projects:'Projects', contact:'Contact', resume:'Get résumé', pdfFa:'رزومه فارسی', pdfEn:'English résumé',
       kicker:'Web designer & developer', h1a:"Hi, I'm Alireza Hassankhani.", h1b:'I build <em>custom</em> web systems.',
       sub:'Full-Stack developer with 5–6 years of experience in WordPress and PHP; from architecture and database to server and final launch.',
       viewP:'View projects', contactMe:'Contact me', open:'Open to new projects',

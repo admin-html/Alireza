@@ -1,3 +1,4 @@
+// متن‌های سایت (فارسی/انگلیسی). برای تعویض عکس‌ها فایل images.js را ویرایش کن.
 window.SITE_PROJECTS=[
  {
   "id": "masterbargh",
